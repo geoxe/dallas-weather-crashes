@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Secrets
+.env
+kaggle.json
+access_token
+
+# Data (too large for GitHub; rebuilt by the scripts)
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+*.duckdb
+*.duckdb.wal
+data/powerbi/
+
+# Editors / OS
+.vs/
+*.pyproj.user
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

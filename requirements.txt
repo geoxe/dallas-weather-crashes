@@ -1,0 +1,4 @@
+pandas>=2.0
+requests>=2.31
+duckdb>=1.0
+kagglehub>=0.4.1
