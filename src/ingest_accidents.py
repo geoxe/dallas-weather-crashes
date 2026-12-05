@@ -1,14 +1,6 @@
-"""
-Step 1: Extract Dallas accidents from the Kaggle US Accidents dataset.
 
-The full CSV is ~3 GB (7.7M rows, whole US), so we read it in chunks and keep
-only rows where State == "TX" and City == "Dallas".
 
-Usage:
-    python src/ingest_accidents.py                      # downloads via kagglehub
-    python src/ingest_accidents.py --csv path/to/US_Accidents_March23.csv
-"""
-import argparse
+import argparse #for running 
 import glob
 import os
 
