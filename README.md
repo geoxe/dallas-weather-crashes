@@ -75,6 +75,27 @@ Never commit this file. Alternatively, download the CSV manually and run
 `src/load.py` checks for unmatched weather hours, missing values, and duplicate IDs,
 and prints accidents per year to surface coverage changes.
 
+Row counts
+  accidents           130,303
+  weather_hourly       63,528
+  hourly_counts        63,528
+
+Data quality checks
+  [OK ] accidents with no matching weather hour: 0
+  [OK ] weather hours with missing precipitation: 0
+  [OK ] duplicate accident IDs: 0
+  [OK ] accidents with missing severity: 0
+
+Accidents per year (watch for coverage changes in the source data)
+  2016: 11,873
+  2017: 17,199
+  2018: 14,200
+  2019: 14,581
+  2020: 17,703
+  2021: 27,356
+  2022: 24,150
+  2023: 3,241
+
 ## Limitations
 - US Accidents comes from traffic-reporting APIs, not police reports, and its coverage
   changes over time. Year-to-year differences may reflect the data source, not real-world trends.

@@ -7,16 +7,16 @@ Usage:
 Then explore with:
     duckdb data/dallas.duckdb  (or run sql/analysis.sql from Python / DBeaver)
 """
-import duckdb
+import duckdb #duckdb viewer and explorer toosl
 
-DB_PATH = "data/dallas.duckdb"
+DB_PATH = "data/dallas.duckdb" #path for created database 
 
+#main method 
+def main(): 
+    con = duckdb.connect(DB_PATH) #creates and connects to the dallas database. con is used to send SQL to the database. 
 
-def main():
-    con = duckdb.connect(DB_PATH)
-
-    with open("sql/schema.sql") as f:
-        con.execute(f.read())
+    with open("sql/schema.sql") as f: #reads the SQL file as one block of text
+        con.execute(f.read()) #runs the SQL quiries in schema.sql 
 
     print("Row counts")
     for table in ["accidents", "weather_hourly", "hourly_counts"]:
