@@ -1,6 +1,6 @@
 -- Creates a database from the cleaned CSV files for analysis. 
-
 --Creates accidents table from the dallas_accidents.csv
+
 CREATE OR REPLACE TABLE accidents AS
 SELECT * FROM read_csv_auto('data/processed/dallas_accidents.csv');
 
