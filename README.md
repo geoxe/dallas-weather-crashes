@@ -8,11 +8,10 @@ with hourly historical weather to measure how weather conditions affect crash fr
 and severity.
 
 ## Key findings
-*(Fill in after running `sql/analysis.sql`; add a dashboard screenshot.)*
 
-1. ...
-2. ...
-3. ...
+1. Wet weather showed a distinct increase in the rate of accidents 
+2. Wet weather accidents were far more severe than dry weather ones.
+3. Accidents were most common in temperatures below freezing and in temperatures above 95°F
 
 ## Architecture
 
