@@ -28,10 +28,50 @@ Citation: Moosavi, Sobhan, Mohammad Hossein Samavatian, Srinivasan Parthasarathy
 Rajiv Ramnath. "A Countrywide Traffic Accident Dataset." 2019.
 
 ## Tech
-Python (pandas, requests), DuckDB ,SQL ,Power BI , VS Code ,Git/GitHub
+Python (pandas, requests), DuckDB , SQL , Power BI , VS Code , Git/GitHub
+
+## How to run
+
+```bash
+python -m venv .venv
+.venv\Scripts\activate           
+pip install -r requirements.txt
+
+python src/ingest_accidents.py   # downloads via Kaggle (see below), filters to Dallas
+python src/ingest_weather.py     # downloads hourly weather from 2016-2023
+python src/load.py               # builds data/dallas.duckdb and runs quality checks
+python src/export_for_powerbi.py # writes Parquet files for the Power BI dashboard
+```
+
+The Power BI report (`dashboard/dallas_weather_crashes.pbix`) imports the Parquet files
+from `data/powerbi/` 
 
 ## Data quality
-`src/load.py` checks for unmatched weather hours, missing values, and duplicate IDs, prints accidents per year to surface coverage changes.
+`src/load.py` checks for unmatched weather hours, missing values, and duplicate IDs,
+and prints accidents per year to surface coverage changes.
+
+```
+Row counts
+  accidents           130,303
+  weather_hourly       63,528
+  hourly_counts        63,528
+
+Data quality checks
+  [OK ] accidents with no matching weather hour: 0
+  [OK ] weather hours with missing precipitation: 0
+  [OK ] duplicate accident IDs: 0
+  [OK ] accidents with missing severity: 0
+
+Accidents per year (watch for coverage changes in the source data)
+  2016: 11,873
+  2017: 17,199
+  2018: 14,200
+  2019: 14,581
+  2020: 17,703
+  2021: 27,356
+  2022: 24,150
+  2023: 3,241
+```
 
 ## Limitations
 - US Accidents comes from traffic-reporting APIs, not police reports, and coverage
