@@ -37,7 +37,7 @@ python -m venv .venv
 .venv\Scripts\activate           
 pip install -r requirements.txt
 
-python src/ingest_accidents.py   # downloads via Kaggle (see below), filters to Dallas
+python src/ingest_accidents.py   # downloads via Kaggle and filters to Dallas
 python src/ingest_weather.py     # downloads hourly weather from 2016-2023
 python src/load.py               # builds data/dallas.duckdb and runs quality checks
 python src/export_for_powerbi.py # writes Parquet files for the Power BI dashboard
