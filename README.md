@@ -1,7 +1,6 @@
 # Dallas Weather vs. Traffic Accidents
-
-> *One-sentence summary goes here once you have results, e.g. "Rain increases Dallas
-> accidents per hour by X%, with the biggest jump during the first rain after a dry spell."*
+Rain increases the Dallas accidents per hour by 50%, 
+the largest jump occuring during the first rain after a three-da dry spell
 
 An end-to-end data pipeline that combines ~7 years of Dallas traffic accident records
 with hourly historical weather to measure how weather conditions affect crash frequency
@@ -12,6 +11,8 @@ and severity.
 1. Wet weather showed a distinct increase in the rate of accidents 
 2. Wet weather accidents were far more severe than dry weather ones.
 3. Accidents were most common in temperatures below freezing and in temperatures above 95°F
+
+![Pipeline architecture](docs/architecture.png)
 
 ## Architecture
 
