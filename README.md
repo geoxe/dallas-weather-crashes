@@ -12,7 +12,7 @@ and severity.
 2. Wet weather accidents were far more severe than dry weather ones.
 3. Accidents were most common in temperatures below freezing and in temperatures above 95°F
 
-![Pipeline architecture](docs/architecture.png)
+![Pipeline architecture](docs/screenshots/architecture.pngarchitecture.png)
 
 ## Architecture
 
